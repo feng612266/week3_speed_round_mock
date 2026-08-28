@@ -1,3 +1,5 @@
+
+
 # Template repository
 
 Template repository for the Jetpack Compose [#AndroidDevChallenge](https://developer.android.com/dev-challenge).
@@ -21,7 +23,7 @@ The CI uses [Spotless](https://github.com/diffplug/spotless) to check if your co
 Internally, Spotless uses [ktlint](https://github.com/pinterest/ktlint) to check the formatting of your code.
 To set up ktlint correctly with Android Studio, follow one of the [listed setup options](https://github.com/pinterest/ktlint#-with-intellij-idea).
 
-Before committing your code, run `./gradlew app:spotlessApply` to automatically format your code.
+Before committing your code, run `./gradlew app:spotlessApply` to automatically format your code and apply the required license headers.
 
 ## License
 ```
